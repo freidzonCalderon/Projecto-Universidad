@@ -1,0 +1,12 @@
+1|Sentadilla|PIERNA|INTERMEDIO|Baja hasta 90°
+2|Prensa|PIERNA|PRINCIPIANTE|Empuja el peso con las piernas
+3|Dominadas|ESPALDA|AVANZADO|Sube hasta pasar la barra
+4|Remo con barra|ESPALDA|INTERMEDIO|Lleva la barra al abdomen
+5|Press Banca|PECHO|PRINCIPIANTE|Baja la barra al pecho
+6|Aperturas con mancuernas|PECHO|INTERMEDIO|Abre brazos hasta nivel del pecho
+7|Curl de Bíceps|BRAZOS|PRINCIPIANTE|Flexiona el codo y sube mancuernas
+8|Fondos en paralelas|BRAZOS|AVANZADO|Baja el cuerpo hasta 90° en codos
+9|Press Militar|HOMBROS|INTERMEDIO|Empuja barra hacia arriba
+10|Elevaciones Laterales|HOMBROS|PRINCIPIANTE|Elevar brazos hasta nivel de hombros
+11|Crunch Abdominal|ABDOMEN|PRINCIPIANTE|Eleva el tronco sin despegar lumbar
+12|Plancha|ABDOMEN|INTERMEDIO|Mantener posición rígida 45-60s
